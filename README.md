@@ -16,7 +16,7 @@
 
 ## Portfolio
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-428a91?style=for-the-badge&logoColor=f0f1c7)](https://badluckz.github.io/Project-MyPortfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-428a91?style=for-the-badge&logoColor=f0f1c7)](https://thanagorn.com/)
 
 ---
 
