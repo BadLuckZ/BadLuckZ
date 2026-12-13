@@ -7,10 +7,9 @@
 
 ## About Me
 
-- Currently studying **Computer Programming (Year 4)** at **Chulalongkorn University**
+- Currently studying **Computer Engineering (Year 4)** at **Chulalongkorn University**
 - Passionate about **Full Stack Development**
 - Interested in **Data Science** and **Machine Learning**
-- Always learning something new and building side projects
 
 ---
 
